@@ -1,0 +1,7 @@
+from tkinter import ttk as ttk
+#calculator software
+# TODO : creat an emty window
+#TODO : add input
+#TODO : add numeric buttons
+#TODO : add functional buttons
+#TODO : add functional and map to related buttons
